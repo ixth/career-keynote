@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Mikhail Menshikov: Recent Experience</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="node_modules/@shower/ribbon/styles/index.css">
+	<style>
+		.shower {
+			--slide-ratio: calc(16 / 9);
+		}
+		.slide hgroup {
+			margin-bottom: 34px;
+		}
+		.slide hgroup h2 {
+			margin-bottom: 6px;
+		}
+		.slide hgroup p {
+			margin: 0;
+			color: var(--color-grey);
+			font: 28px/1.2 'PT Sans Narrow', sans-serif;
+		}
+		#career-at-a-glance li {
+			font-size: 20px;
+			line-height: 1.6;
+		}
+	</style>
+</head>
+<body class="shower list">
+	<header class="caption">
+		<h1>Mikhail Menshikov</h1>
+		<p>Senior Frontend Developer</p>
+	</header>
+
+	<section class="slide" id="cover">
+		<hgroup>
+			<h2>Mikhail Menshikov</h2>
+			<p>Senior Frontend Developer · 15 years</p>
+		</hgroup>
+		<p>I build frontends from scratch, take them to production and keep them running: architecture, delivery, monitoring.</p>
+	</section>
+
+	<section class="slide" id="career-at-a-glance">
+		<h2>Career at a glance</h2>
+		<ul>
+			<li><time datetime="2025">2025</time>–<time datetime="2026">2026</time> <strong>Digital Biz Factory:</strong> migrant services and identity verification</li>
+			<li><time datetime="2023">2023</time>–<time datetime="2025">2025</time> <strong>inDrive.Services:</strong> marketplace for local tradespeople</li>
+			<li><time datetime="2021">2021</time>–<time datetime="2022">2022</time> <strong>Yandex.Business:</strong> advertising and landing pages for businesses</li>
+			<li><time datetime="2020">2020</time>–<time datetime="2021">2021</time> <strong>UNIWEB:</strong> Frontend Team Lead; employee training platform, from idea to MVP</li>
+			<li><time datetime="2016">2016</time>–<time datetime="2020">2020</time> <strong>HeadHunter:</strong> mobile site for job seekers, accounts for large employers</li>
+			<li><time datetime="2015">2015</time>–<time datetime="2016">2016</time> <strong>Lazada:</strong> multi-regional e-commerce, cart, checkout, order tracking</li>
+			<li><time datetime="2012">2012</time>–<time datetime="2015">2015</time> <strong>Yandex.Passport:</strong> login, account management, OAuth tokens</li>
+			<li><time datetime="2011">2011</time>–<time datetime="2012">2012</time> <strong>TradingView:</strong> charting and technical analysis tools</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="digital-biz-factory">
+		<hgroup>
+			<h2>Digital Biz Factory</h2>
+			<p class="employment-period"><time datetime="2025-02">Feb 2025</time>&nbsp;– <time datetime="2026-09">Sep 2026</time></p>
+		</hgroup>
+		<p><strong>Context:</strong> a government-scale digital migration and identity platform for foreign citizens in Kazakhstan.</p>
+		<p><strong>Scope:</strong> authentication, identity verification, individual identification number application, personal cabinet.</p>
+		<p><strong>My part:</strong> set the frontend architecture for two products and owned their frontend delivery. About 1,750 commits and 166 tickets over 19 months.</p>
+	</section>
+
+	<section class="slide" id="two-products">
+		<h2>Two products</h2>
+		<ul>
+			<li>Migrant-services app: main frontend author (78% of commits), live on the web in 5 languages; the same TypeScript/React codebase also builds Android and iOS apps (Capacitor)</li>
+			<li>Identity-verification widget: built from scratch and embedded by partner apps</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="identity-verification">
+		<h2>Identity verification</h2>
+		<ul>
+			<li>Biometric liveness with VisionLabs LUNA and OCR document recognition with Regula</li>
+			<li>Designed the flow around them: document, liveness, face search, geolocation, review, return to the partner</li>
+			<li>Failure handling: retries, fallbacks for backend errors, session expiry, request tracing</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="api-contracts">
+		<h2>API contracts</h2>
+		<ul>
+			<li>Designed TypeSpec specifications as the contract between frontend and backend teams</li>
+			<li>Generated typed API clients from OpenAPI (Orval)</li>
+			<li>Added MSW mocks for every endpoint, so both sides could develop in parallel and demo ahead of the backend</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="frontend-platform">
+		<h2>Frontend platform</h2>
+		<ul>
+			<li>pnpm and Turborepo monorepo with shared packages</li>
+			<li>Feature-Sliced Design with Effector models</li>
+			<li>Feature flags, localization, runtime configuration</li>
+			<li>Embeddable widgets, plus a sandbox for partner integrators</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="delivery-and-team">
+		<h2>Delivery and team</h2>
+		<ul>
+			<li>Adopted the company's existing GitLab CI templates and configured them for our projects: caching, quality gates, automatic stage deploys</li>
+			<li>Docker, Android and iOS builds, with release flavours chosen by branch</li>
+			<li>Code review, mentoring, onboarding frontend engineers</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="indrive-services">
+		<hgroup>
+			<h2>inDrive.Services</h2>
+			<p class="employment-period"><time datetime="2023-04">Apr 2023</time>&nbsp;– <time datetime="2025-02">Feb 2025</time></p>
+		</hgroup>
+		<p><strong>Context:</strong> a marketplace where customers post a job and find local tradespeople, on a global site and 7 country domains, in 5 languages.</p>
+		<p><strong>Scope:</strong> service catalogue, order creation, user accounts, provider onboarding.</p>
+		<p><strong>My part:</strong> joined a three-person frontend effort and within a year became its main owner, with about 83% of 2024 commits.</p>
+	</section>
+
+	<section class="slide" id="seo">
+		<h2>SEO</h2>
+		<ul>
+			<li>SSR, metadata, structured data, SEO-optimized content</li>
+			<li>Multi-domain SEO: canonicals, hreflang, per-domain sitemaps and robots.txt</li>
+			<li>Server-side redirects; migrated the live site to a new URL scheme without breaking old links</li>
+			<li>Result: steady organic traffic growth</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="product">
+		<h2>Product</h2>
+		<ul>
+			<li>Order form redesign and A/B experiments, including splits by device</li>
+			<li>Phone login reworked to call the auth service directly, with timeouts and error handling</li>
+			<li>Right-to-left support prepared for Arabic</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="delivery">
+		<h2>Delivery</h2>
+		<ul>
+			<li>Introduced GitHub Actions CI/CD and a multi-stage Docker build</li>
+			<li>Automated translations: a change to English copy opens translation pull requests</li>
+			<li>Result: release cycle went from bi-weekly to daily</li>
+		</ul>
+	</section>
+
+	<section class="slide" id="observability">
+		<h2>Observability</h2>
+		<ul>
+			<li>Integrated Sentry, Grafana, and Kibana</li>
+			<li>Integrated the Golden Signals dashboard template: Prometheus metrics and alerts on latency, traffic, errors and saturation</li>
+		</ul>
+	</section>
+
+	<div class="progress"></div>
+
+	<script src="node_modules/@shower/core/dist/index.js"></script>
+</body>
+</html>
